@@ -1,5 +1,5 @@
 ### Standing
-Default, self explanatory. Is also applied by most throws, even if they caught you airborne (e.g. Rig's `[BND]6H+K K`)
+Self explanatory. Is also applied by most throws, even if they caught you airborne (e.g. Rig's `[BND]6H+K K`)
 
 ### Crouching
 Self explanatory. 
