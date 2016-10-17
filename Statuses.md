@@ -16,5 +16,7 @@ I couldn't spot any difference from `Jump`. Probably guarantees invulnerability 
 ### Jumping
 In most cases it is like stun for when you not standing on your feet. It is possible to get from this status back to `Standing` (Jacky's `6H+K` or ropes bounce). Sometimes is also initiated manually (Ayane's `[BT]H+K`)
 
+According to Lesson 32.2, Jumping characters can't be thrown or hit by low strikes, but any other strikes will land as hi counter.
+
 ### Down
 On the ground. Probably ground throws can only land during this status.
