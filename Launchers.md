@@ -26,3 +26,5 @@ Here's example for Rig's `33K` as for Steam Ver.1.08
 * backturned stun critical level 1-3 standing: 1.86
 * backturned stun critical level 1-3 crouch: ??? (couldn't find a move that would cause long enough BT crouch stun)
 * 33K that lands as hi-counter on `[BND]8K` after blocking `9K`: 2.04-2.15
+
+According to tutorial 20.7, bounce height isn't affected by weight
